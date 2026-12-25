@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="62" viewBox="0 0 900 62">
+<defs>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0ea5e9"/><stop offset="0.6" stop-color="#0ea5e9" stop-opacity="0.25"/><stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/></linearGradient>
+<linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#7dd3fc" stop-opacity="0"/><stop offset="0.5" stop-color="#7dd3fc"/><stop offset="1" stop-color="#7dd3fc" stop-opacity="0"/></linearGradient>
+</defs>
+<text x="0" y="37" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="15" font-weight="600" fill="#0ea5e9">02</text>
+<text x="34" y="38" font-family="Segoe UI,-apple-system,Helvetica,Arial,sans-serif" font-size="23" font-weight="600" fill="#e6edf3">Pengalaman</text>
+<rect x="0" y="53" width="900" height="2" fill="url(#g)"/>
+<rect x="-180" y="53" width="180" height="2" fill="url(#s)"><animate attributeName="x" from="-180" to="900" dur="5s" repeatCount="indefinite"/></rect>
+</svg>
